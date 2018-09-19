@@ -13,11 +13,13 @@
 * Layer: Layers can be: fully connected, Convolutional, Pool.
 * Fully Connected Layer: A layer where every neuron is connected to every single input
 * Ground Truth: the actual value that we are trying to predict be it a class to classify, a rating to predict, a bounding box to overlap, etc. It is the value that our machine learning algorithm is trying to emulate.
-### Techniques:
+#### Techniques:
 * Boosting: 
 * Dropout: with some probability p, we turn off certain amount of neurons in a layer.
 * Batch Normalization:
-### Solvers:
+* Truncated SVD: used for "compressing" layers so they output similar values with less parameters. I think it was used in Fast R-CNN.
+* Hard Negative Mining: Test your algorithm after training. Take every false positive you get and make it a training example. Repeat until?
+#### Solvers:
 * Stochastic Gradient Descent (SGD): faster version of Gradient Descent. Instead of calculating the gradient over all datapoints in takes a minibatch of N points. Then it updates the gradient. Empirically it converges.
 * Synchronized SGD: I assume it is a version of SGD designed to work in parallel.
 ### Computer Vision Topics
@@ -52,12 +54,14 @@
 * Fully Convolutional Neural Network (FCN)
 * RoIPool: submodule in Fast R-CNN that takes a variable size RoI and transforms it into a fixed size W x H vector. 
 * RoIAlign: submodule in Mask R-CNN that rectifies quantization from RoIPool and correctly aligns features to their spatial location.
+* Overfeat?
 
 ### Algorithms:
-* Non Maximum Suppression
+* Non Maximum Suppression: designed to deduplicate similar bounding boxes. Chooses the best bounding box then eliminates any other bounding boxes that have IoU above a certain threshold. Repeats until no more bounding boxes are left.
 ### Activation Functions:
 * ReLU
 * Sigmoid
+* Softmax
 ### Loss Functions
 * Cross Entropy Loss:
 * Smooth L2? (from Fast R-CNN paper):
@@ -87,3 +91,6 @@
 * AlexNet
 * VGG 16 paper
 * ResNet Paper.
+* ReLU
+* FPN
+* FCN
