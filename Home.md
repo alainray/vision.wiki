@@ -67,11 +67,23 @@
 * Average Recall (AR): ??
 * AUC: Area under Curve. Area under the Average Recall - Average Precision curve.
 ### Datasets
-* Charades:
+* Actor-Action Dataset (A2D):
+* Charades: a video dataset. Around 9.000 videos. Complex, everyday situations taken by smartphones. Many actions per video.
 * Common Objects in Context (COCO):
 * DensePose COCO:
+* ImageNet
 * Pascal Visual Object Classes (VOC):
 ### Conferences:
 * ICCV:
 * ECCV: European Conference in Computer Vision.
 ### Papers
+* R-CNN
+* Fast R-CNN
+* SPPNet
+* Faster R-CNN
+* Mask
+* Charades Dataset.
+* A2D Dataset
+* AlexNet
+* VGG 16 paper
+* ResNet Paper.
