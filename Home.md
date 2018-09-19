@@ -3,12 +3,20 @@
 ### Machine Learning Topics
 
 #### Problems:
+* Exploding/Vanishing gradients:
+* Overfitting: learning models that have excellent training performance but poor generalization performance. Basically, learning to predict for the training dataset and not any dataset.
+* Data augmentation: how to make the best out of the datasets we have so we can learn as general a model as possible.
 * 
 #### Jargon:
 * Backbone:
-* Convolutional Neural Network:
-* Layer:
-* Fully Connected Layer: 
+* Convolutional Neural Network: A neural network that contains at least one convolutional layer.
+* Layer: Layers can be: fully connected, Convolutional, Pool.
+* Fully Connected Layer: A layer where every neuron is connected to every single input
+* Ground Truth: the actual value that we are trying to predict be it a class to classify, a rating to predict, a bounding box to overlap, etc. It is the value that our machine learning algorithm is trying to emulate.
+### Techniques:
+* Boosting: 
+* Dropout: with some probability p, we turn off certain amount of neurons in a layer.
+* Batch Normalization:
 ### Solvers:
 * Stochastic Gradient Descent (SGD): faster version of Gradient Descent. Instead of calculating the gradient over all datapoints in takes a minibatch of N points. Then it updates the gradient. Empirically it converges.
 * Synchronized SGD: I assume it is a version of SGD designed to work in parallel.
@@ -20,7 +28,7 @@
 * Semantic Segmentation: All the highlighted things are dogs.
 * Instance Segmentation: This is the location of each and every dog.
 * Multiscale detection: how do we detect an object at different scales?
-* Region Proposal: what are the best places to look in an image to find objects?
+* Region Proposal: what are the best places to look for in an image to find objects?
 
 #### Jargon
 * Action:
