@@ -1,22 +1,26 @@
 ## Computer Vision Knowledge Repository
 
-### Machine Learning Jargon
+### Machine Learning Topics
 
 #### Problems:
 * 
-#### Other:
+#### Jargon:
 * Backbone:
 * Convolutional Neural Network:
-* 
-
-### Computer Vision Jargon
+* Layer:
+* Fully Connected Layer: 
+### Solvers:
+* Stochastic Gradient Descent (SGD): faster version of Gradient Descent. Instead of calculating the gradient over all datapoints in takes a minibatch of N points. Then it updates the gradient. Empirically it converges.
+* Synchronized SGD: I assume it is a version of SGD designed to work in parallel.
+### Computer Vision Topics
 
 #### Problems
 * Classification: This image includes a dog.
 * Localization: The dog is here.
 * Semantic Segmentation: All the highlighted things are dogs.
 * Instance Segmentation: This is the location of each and every dog.
-* Multiscale detection:
+* Multiscale detection: how do we detect an object at different scales?
+* Region Proposal: what are the best places to look in an image to find objects?
 
 #### Jargon
 * Action:
@@ -30,9 +34,9 @@
 * AlexNet
 * VGG-16:
 * ResNet 50/101:
-* R-CNN: a CNN that uses regions for localization and classification of objects in images. It uses an external Region Proposal Method, in the case of the paper, Selective Search.
+* R-CNN: a CNN that uses region proposals for localization and classification of objects in images. It uses an external Region Proposal Method. In the case of the paper, Selective Search. Saves features to disk for each proposal. Quite slow.
 * SPPNet: an improvement over R-CNN that speeds it up by 
-* Fast R-CNN: an improvement over R-CNN that speeds it up by sharing computation between RoIs. It still uses an external Region Proposal Method.
+* Fast R-CNN: an improvement over R-CNN that speeds it up by sharing computation between RoIs. It still uses an external Region Proposal Method. Takes some insight from SPPNet.
 * Region Proposal Network (RPN): a submodule in Faster R-CNN that learns how to propose Region Proposals while sharing layers with Fast R-CNN. Thus it makes Region Proposal almost cost free as it is included in the computations for the rest of the network.
 * Faster R-CNN: an improvement over Fast R-CNN that includes an RPN instead of using an external Region Proposal Method like Selective Search.
 * Feature Pyramid Network (FPN): a network designed to efficiently solve the multiscale detection problem by generating strong features at all levels of the network.
@@ -54,4 +58,12 @@
 * IoU: Intersection over Union. Basically, how much two rectangles overlap. Usually used to determine how close a proposed bounding box is to a ground truth box. Can be used in masks as well, however, I do not know how to calculate it then.
 * Average Recall (AR): ??
 * AUC: Area under Curve. Area under the Average Recall - Average Precision curve.
+### Datasets
+* Charades:
+* Common Objects in Context (COCO):
+* DensePose COCO:
+* Pascal Visual Object Classes (VOC):
+### Conferences:
+* ICCV:
+* ECCV: European Conference in Computer Vision.
 ### Papers
